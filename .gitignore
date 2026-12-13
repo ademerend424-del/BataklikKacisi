@@ -1,0 +1,27 @@
+# Unity'nin kendisinin yeniden olusturdugu klasorler
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/.utmp/
+
+# Visual Studio / Rider dosyalari
+/.vs/
+/.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+
+# Araclarin gecici dosyalari
+/.playwright-mcp/
+
+# Sifre ve imza dosyalari
+.env
+*.keystore
+*.jks
+
+# Derleme ciktisi
+/build/
